@@ -61,3 +61,39 @@
   50% { transform: translate(24px,160px) }
   100% { transform: translate(0,320px) }
 }
+
+
+/* Snow follows the wordmark and controls without changing their hit areas. */
+.brand, .social a, .hero .actions .btn { position: relative }
+.brand::after, .social a::before, .hero .actions .btn::before,
+nav a:is([href="packs.html"], [href="games.html"])::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: -7px 2px auto;
+  height: 14px;
+  background: url(drift.svg) center/100% 100% no-repeat;
+}
+.brand::after {
+  inset: calc(50% - 15px) 0 auto auto;
+  width: 122px;
+  height: 11px;
+}
+#discord::before, .hero .actions .secondary::before { transform: scaleX(-1) }
+nav a:is([href="packs.html"], [href="games.html"])::before {
+  inset: calc(50% - 16px) 0 auto;
+  height: 10px;
+}
+@media (max-width:1070px) {
+  .social a::before { height: 10px; top: -5px }
+}
+@media (max-width:850px) {
+  nav a:is([href="packs.html"], [href="games.html"])::before {
+    left: 14px;
+    width: 5.4em;
+  }
+  nav a[href="packs.html"]::before { width: 6.4em }
+}
+@media (max-width:700px) {
+  .brand::after { width: 102px; top: calc(50% - 13px); height: 10px }
+}
