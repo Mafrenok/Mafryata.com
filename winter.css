@@ -1,0 +1,63 @@
+.hero h1 {
+  position: relative;
+  margin-top: clamp(40px, 6vw, 78px);
+}
+.hero h1::after {
+  content: "";
+  position: absolute;
+  width: 105.3846%;
+  right: 0;
+  top: -78%;
+  height: 110%;
+  background: url(crown.svg) center/contain no-repeat;
+  filter: drop-shadow(0 2px 1px #37206a55);
+  pointer-events: none;
+}
+@media (max-width:700px) {
+  .hero h1 { margin-top: min(13vw, 56px) }
+}
+:is(.card, .catalog article, #round, #finish, .packs details) {
+  position: relative;
+  overflow: visible;
+}
+.card .cover, article .trio {
+  border-radius: 17px 17px 0 0;
+  overflow: hidden;
+}
+:is(.card, .catalog article, #round, #finish, .packs details)::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset: -10px 1px auto;
+  height: 21px;
+  background: url(drift.svg) 0 0 / 100% 100% no-repeat;
+  pointer-events: none;
+}
+:is(.card, article):nth-child(even)::before { transform: scaleX(-1) }
+@media (prefers-reduced-motion: no-preference) {
+  body::before, body::after {
+    content: "";
+    position: fixed;
+    inset: -320px -50px 0;
+    z-index: 4;
+    pointer-events: none;
+    background:
+      radial-gradient(circle at 13% 8%, #fffD 1px, transparent 2px),
+      radial-gradient(circle at 54% 41%, #fff9 1.5px, transparent 2.5px),
+      radial-gradient(circle at 86% 77%, #effaffaa 1px, transparent 2px),
+      radial-gradient(circle at 22% 91%, #fff9 .8px, transparent 1.6px);
+    background-size: 347px 320px;
+    animation: snowfall 9s linear infinite;
+  }
+  body::after {
+    background-size: 253px 320px;
+    opacity: .57;
+    animation-duration: 15s;
+    animation-delay: -6s;
+  }
+}
+@keyframes snowfall {
+  0% { transform: translate(0,0) }
+  50% { transform: translate(24px,160px) }
+  100% { transform: translate(0,320px) }
+}
