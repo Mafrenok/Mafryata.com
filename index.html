@@ -9,6 +9,15 @@
 <link rel="stylesheet" href="style.css?v=3">
 <link rel="stylesheet" href="winter.css?v=3">
 <script defer src="script.js?v=3"></script>
+<style>
+.hero .actions{display:grid;grid-template-columns:auto auto;max-width:min(100%,420px)}
+.hero .launcher{grid-column:1/-1;min-height:58px;white-space:normal;text-align:center;background:linear-gradient(105deg,#663ad7,#8c42e5);font-size:clamp(15px,2vw,18px)}
+.hero .launcher svg{width:22px;height:22px;flex:none}
+@media(max-width:700px){
+  .hero .actions{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero .actions .btn{white-space:normal;padding-inline:4px}
+}
+</style>
 </head>
 <body class="index">
 <header>
@@ -34,6 +43,7 @@
 <div class="actions">
 <a class="btn" href="packs.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill-rule="evenodd" d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Ресурс-паки</a>
 <a class="btn secondary" href="games.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 6h10q4 0 5 11q0 5-6-1H8q-6 6-6 1Q3 6 7 6ZM6 11h4M8 9v4m7-1h.2M18 10h.2"/></svg>Мини-игры</a>
+<a class="btn launcher" href="https://github.com/Mafrenok/MAFRYATA-Launcher/releases/download/v0.3.1/Mafryata-Setup-0.3.1.exe" download="Mafryata-Setup-0.3.1.exe" title="Windows · Mafryata Launcher 0.3.1"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Скачать Mafryata Launcher</a>
 </div></div></section>
 <section class="wrap news" id="news">
 <div class="section-heading">
