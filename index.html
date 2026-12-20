@@ -7,62 +7,34 @@
 <meta name="description" content="Игровое сообщество Mafryata. Ресурс-паки для Minecraft 1.8.9, мини-игры и новости сообщества.">
 <link rel="icon" href="mark.svg">
 <link rel="stylesheet" href="style.css?v=3">
-<link rel="stylesheet" href="winter.css?v=3">
+<link rel="stylesheet" href="polar.css">
 <script defer src="script.js?v=3"></script>
-<style>
-.hero .actions{display:grid;grid-template-columns:auto auto;max-width:min(100%,420px)}
-.hero .launcher{grid-column:1/-1;min-height:58px;white-space:normal;text-align:center;background:linear-gradient(105deg,#663ad7,#8c42e5);font-size:clamp(15px,2vw,18px)}
-.hero .launcher svg{width:22px;height:22px;flex:none}
-@media(max-width:700px){
-  .hero .actions{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .hero .actions .btn{white-space:normal;padding-inline:4px}
-}
-</style>
+<script defer src="portal.js"></script>
 </head>
 <body class="index">
-<header>
-<div class="wrap bar">
-<a class="brand" href="index.html"><img src="mark.svg" alt=""><img src="title.svg" alt="MAFRYATA"></a>
-<nav id="menu">
-<a href="index.html" aria-current="page">Главная</a>
-<a href="index.html#news">Новости</a>
-<a href="games.html">Мини-игры</a>
-<a href="packs.html">Ресурс-паки</a>
-</nav>
-<div class="social">
-<a id="telegram" href="https://t.me/mafryata" target="_blank" rel="noopener" aria-label="Telegram"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M2 11L21 3Q23 2 22 6L19 20Q18.7 22 16.5 20.5L10 16Q9 15 10 14L18 7L7 14L2 12.5Q0 12 2 11"/></svg><span>Telegram</span></a>
-<a id="discord" href="https://discord.gg/WU2s5YCsh7" target="_blank" rel="noopener" aria-label="Discord"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M5 4L9 3L10 5H14L15 3L19 4Q23 9 23 18L17 21L15.5 19L18 17.5Q12 20 6 17.5L8.5 19L7 21L1 18Q1 9 5 4M6 12.5a2 2.4 0 1 0 4 0a2 2.4 0 1 0-4 0M14 12.5a2 2.4 0 1 0 4 0a2 2.4 0 1 0-4 0"/></svg><span>Discord</span></a></div>
-<button id="toggle" aria-expanded="false" aria-controls="menu" aria-label="Меню"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill-rule="evenodd" d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-</div></header>
-<main>
-<section class="hero">
-<div class="wrap">
-<div class="label"><i></i>Игровое сообщество</div>
-<h1><img src="title.svg" alt="MAFRYATA"></h1>
+<header><div class="bar">
+<a class="brand" href="index.html"><img src="mark.svg" alt="">MAFRYATA</a>
+<button id="toggle" aria-controls="menu" aria-label="Меню" aria-expanded="false">☰</button>
+<nav id="menu"><a href="index.html" aria-current="page"><span>01</span> Главная</a>
+<a href="index.html#news" ><span>02</span> Новости</a>
+<a href="games.html" ><span>03</span> Мини-игры</a>
+<a href="packs.html" ><span>04</span> Ресурс-паки</a>
+<a href="index.html#launcher" ><span>05</span> Лаунчер</a>
+<a href="https://t.me/mafryata" ><span>06</span> Telegram ↗</a>
+<a href="https://discord.gg/WU2s5YCsh7" ><span>07</span> Discord ↗</a>
+</nav></div></header>
+<div class="tools wrap"><span>❄　Зимний сезон</span><button id="note" aria-label="Музыка" aria-expanded="false" aria-controls="music">♫</button><button id="join">Регистрация</button></div>
+<main><div class="wrap"><section id="launcher">
+<div class="intro"><b>✦　ИГРОВОЕ СООБЩЕСТВО</b><h1>MAFRYATA</h1>
 <p>Играем вместе в Minecraft, GTA V и CS2.<br>Заходи в Discord и собирай команду.</p>
-<div class="actions">
-<a class="btn" href="packs.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill-rule="evenodd" d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Ресурс-паки</a>
-<a class="btn secondary" href="games.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 6h10q4 0 5 11q0 5-6-1H8q-6 6-6 1Q3 6 7 6ZM6 11h4M8 9v4m7-1h.2M18 10h.2"/></svg>Мини-игры</a>
-<a class="btn launcher" href="https://github.com/Mafrenok/MAFRYATA-Launcher/releases/download/v0.3.1/Mafryata-Setup-0.3.1.exe" download="Mafryata-Setup-0.3.1.exe" title="Windows · Mafryata Launcher 0.3.1"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Скачать Mafryata Launcher</a>
-</div></div></section>
-<section class="wrap news" id="news">
-<div class="section-heading">
-<h2>Новости сообщества</h2>
-<a href="https://t.me/mafryata" target="_blank" rel="noopener">Все в Telegram ↗</a></div>
-<div class="grid">
-<a class="card" href="packs.html">
-<div class="cover pack">
-<div class="trio"><img src="textures/Purple-diamond.png" alt=""><img src="textures/Purple-diamond_chestplate.png" alt=""><img src="textures/Purple-diamond_pickaxe.png" alt=""></div></div>
-<div class="text"><b>Minecraft</b>
-<h3>MafryataPVP v0.1 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill-rule="evenodd" d="M5 19 19 5M6 5h13v13"/></svg></h3>Пять цветов одного ресурс-пака для Minecraft 1.8.9. Выбирай свой.</div></a>
-<a class="card" href="games.html">
-<div class="cover"><img src="art/gta1.webp" alt=""></div>
-<div class="text"><b>Мини-игры</b>
-<h3>Насколько ты знаешь игры? <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill-rule="evenodd" d="M5 19 19 5M6 5h13v13"/></svg></h3>По 10 вопросов про GTA V, Minecraft и CS2. Сможешь пройти без ошибок?</div></a>
-<a class="card" href="https://discord.gg/WU2s5YCsh7" target="_blank" rel="noopener">
-<div class="cover city"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M5 4L9 3L10 5H14L15 3L19 4Q23 9 23 18L17 21L15.5 19L18 17.5Q12 20 6 17.5L8.5 19L7 21L1 18Q1 9 5 4M6 12.5a2 2.4 0 1 0 4 0a2 2.4 0 1 0-4 0M14 12.5a2 2.4 0 1 0 4 0a2 2.4 0 1 0-4 0"/></svg></div>
-<div class="text"><b>Discord</b>
-<h3>Встречаемся в Discord <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill-rule="evenodd" d="M5 19 19 5M6 5h13v13"/></svg></h3>Заходи в голосовые комнаты. Скоро на сервере появятся турниры и новые роли.</div></a>
-</div></section></main>
+<div class="links"><a class="btn" href="https://github.com/Mafrenok/MAFRYATA-Launcher/releases/download/v0.3.1/Mafryata-Setup-0.3.1.exe">↓　Скачать лаунчер</a><a href="https://discord.gg/WU2s5YCsh7">Discord ↗</a></div>
+<small>Windows x64　·　Mafryata Launcher 0.3.1</small></div></section>
+<div class="shortcuts"><a href="games.html">✦　Мини-игры <span>→</span></a><a href="packs.html">◇　Ресурс-паки <span>→</span></a></div>
+<section id="news"><div class="section-heading"><h2>Новости сообщества</h2><a href="https://t.me/mafryata">Все в Telegram ↗</a></div>
+<a class="post" href="https://github.com/Mafrenok/MAFRYATA-Launcher/releases/tag/v0.3.1"><div class="stamp"><img src="mark.svg" alt=""></div><div><b>РЕЛИЗ　/　0.3.1</b><h3>Вышел Mafryata Launcher</h3>Создавай сборки Minecraft, подбирай моды и смотри скриншоты в одном окне.</div><span>↗</span></a>
+<a class="post" href="games.html"><div class="stamp"><img src="art/gta1.webp" alt=""></div><div><b>МИНИ-ИГРЫ</b><h3>Насколько ты знаешь игры?</h3>По 10 вопросов про GTA V, Minecraft и CS2. Сможешь пройти без ошибок?</div><span>→</span></a>
+<a class="post" href="https://discord.gg/WU2s5YCsh7"><div class="stamp">#</div><div><b>DISCORD</b><h3>Встречаемся в Discord</h3>Заходи в голосовые комнаты. Скоро на сервере появятся турниры и новые роли.</div><span>↗</span></a>
+</section></div></main>
 <footer class="wrap">© 2026 MAFRYATA <a href="#">Наверх ↑</a></footer>
 </body></html>
+
