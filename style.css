@@ -32,7 +32,7 @@ nav a[aria-current]:after{content:"";position:absolute;inset:auto 0 0;height:3px
 #discord svg{color:#a39aff}
 .social a:hover,#toggle:hover{background:#37314f}
 #toggle{display:none}
-.hero{background:linear-gradient(0deg,var(--bg),transparent 16%),linear-gradient(90deg,#0b081bc9,#10092391 32%,transparent 58%),url(sunset.webp) 57% center/cover}
+.hero{background:linear-gradient(0deg,var(--bg),transparent 16%),linear-gradient(90deg,#0b081bc9,#10092391 32%,transparent 58%),url("sunset.webp?v=430c670") 57% center/cover}
 .hero .wrap{min-height:clamp(465px,36vw,670px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:60px 76px}
 .label,small,.text b{color:var(--lilac);text-transform:uppercase;font:bold 12px/1.5 monospace;letter-spacing:1.7px;gap:13px}
 .label i,.section-heading h2:before{display:inline-block;width:18px;height:18px;background:currentColor;clip-path:polygon(40% 0,60% 0,60% 25%,75% 25%,75% 40%,100% 40%,100% 60%,75% 60%,75% 75%,60% 75%,60% 100%,40% 100%,40% 75%,25% 75%,25% 60%,0 60%,0 40%,25% 40%,25% 25%,40% 25%)}
@@ -58,7 +58,7 @@ nav a[aria-current]:after{content:"";position:absolute;inset:auto 0 0;height:3px
 .trio img{width:21%;image-rendering:pixelated;filter:drop-shadow(0 6px 0 #130c2f88);transform:rotate(-12deg)}
 .trio img:nth-child(2){width:27%;transform:none}
 .trio img:last-child{transform:rotate(12deg)}
-.city{display:grid;place-items:center;background:linear-gradient(#4935dc52,#282399bf),url(sunset.webp) right top/155% auto}
+.city{display:grid;place-items:center;background:linear-gradient(#4935dc52,#282399bf),url("sunset.webp?v=430c670") right top/155% auto}
 .city svg{width:27%;height:auto;filter:drop-shadow(0 7px #372889)}
 .text{padding:20px 22px 24px;color:var(--muted);font-size:15px}
 .text b{letter-spacing:1px}
@@ -69,7 +69,7 @@ h3 svg{color:var(--lilac)}
 aside{padding:22px 26px;font-weight:bold;gap:12px}
 small{background:#31244c;padding:5px 12px;border-radius:7px}
 footer.wrap{border-top:1px solid var(--line);margin-top:60px;padding-block:28px;color:var(--muted);font-size:14px}
-body:not(.index) main{background:linear-gradient(transparent,var(--bg) 390px),linear-gradient(90deg,#100d23 5%,#130c2988),url(sunset.webp) 60% top/auto 410px no-repeat}
+body:not(.index) main{background:linear-gradient(transparent,var(--bg) 390px),linear-gradient(90deg,#100d23 5%,#130c2988),url("sunset.webp?v=430c670") 60% top/auto 410px no-repeat}
 .inner{padding-top:64px}
 .games-grid .grid,.catalog{margin-top:36px}
 .games .cover{aspect-ratio:1.62}
@@ -99,6 +99,9 @@ progress{width:100%;height:7px;margin:16px 0;accent-color:#b182ff}
 #feedback:not(:empty),#review h2{margin-top:22px}
 #round .actions{justify-content:space-between}
 #review details{background:#211e31;margin-top:12px}
+@media(min-width:851px) and (max-width:1200px){
+ .hero{background-position:70% center}
+}
 @media(max-width:1070px){
  .social a span{display:none}
  .social a,#toggle{padding:11px}
@@ -116,7 +119,7 @@ progress{width:100%;height:7px;margin:16px 0;accent-color:#b182ff}
  nav a[aria-current]{background:#29233f;border-radius:9px;color:var(--lilac)}
  nav a[aria-current]:after{display:none}
  .catalog,.grid{grid-template-columns:repeat(2,1fr)}
- .hero{background-position:60% center}
+ .hero{background-position:76% center}
  .hero p{font-size:16px}
  .btn{padding-inline:16px}
 }
@@ -126,7 +129,7 @@ progress{width:100%;height:7px;margin:16px 0;accent-color:#b182ff}
  .brand img:first-child{width:28px}
  .social,header .bar,.brand{gap:7px}
  .social a,#toggle{padding:9px}
- .hero{background:linear-gradient(transparent 68%,var(--bg) 100%) top/100% min(64vw,340px) no-repeat,url(sunset.webp) 87% top/auto min(64vw,340px) no-repeat}
+ .hero{background:linear-gradient(transparent 68%,var(--bg) 100%) top/100% min(64vw,340px) no-repeat,url("sunset.webp?v=430c670") 78% top/auto min(64vw,340px) no-repeat}
  .hero .wrap{align-items:center;text-align:center;padding:min(63vw,335px) 0 10px;min-height:0}
  .hero h1{width:min(100%,420px);margin:17px 0}
  .hero p,p{font-size:16px}

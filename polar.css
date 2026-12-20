@@ -1,5 +1,5 @@
-:root{--bg:#100b20;--panel:#21182f;--line:#ba9afa42;--muted:#dbd0f2;--lilac:#d7baff;--peak:url("winter-mountains.webp")}
-body,body.index{font-family:system-ui,sans-serif;background:linear-gradient(180deg,#1a103f50 0%,#2012369c 46%,#100b20ed 100%),var(--peak) center center/cover no-repeat fixed,#100b20;overflow-x:clip}
+:root{--bg:#100b20;--panel:#21182f;--line:#ba9afa42;--muted:#dbd0f2;--lilac:#d7baff;--peak:url("sunset.webp?v=430c670")}
+body,body.index{font-family:system-ui,sans-serif;background:linear-gradient(180deg,#1a103f50 0%,#2012369c 46%,#100b20ed 100%),var(--peak) 77% center/cover no-repeat fixed,#100b20;overflow-x:clip}
 body:not(.index) main{background:none}
 .wrap,header .bar{width:min(90%,1240px);margin-inline:auto}
 header{background:#100b20d6;backdrop-filter:blur(18px);border-bottom:1px solid #dbccff31}
