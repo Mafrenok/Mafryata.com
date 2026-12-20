@@ -7,34 +7,35 @@
 <meta name="description" content="Игровое сообщество Mafryata. Ресурс-паки для Minecraft 1.8.9, мини-игры и новости сообщества.">
 <link rel="icon" href="mark.svg">
 <link rel="stylesheet" href="style.css?v=3">
-<link rel="stylesheet" href="polar.css?v=alpine2">
+<link rel="stylesheet" href="polar.css?v=winter2026-3">
 <script defer src="script.js?v=3"></script>
 <script defer src="portal.js"></script>
 </head>
 <body class="index">
 <header><div class="bar">
-<a class="brand" href="index.html"><img src="mark.svg" alt="">MAFRYATA</a>
+<a class="brand" href="index.html"><img src="mark.svg" alt=""><img class="brand-title" src="title.svg" alt="MAFRYATA"></a>
 <button id="toggle" aria-controls="menu" aria-label="Меню" aria-expanded="false">☰</button>
-<nav id="menu"><a href="index.html" aria-current="page"><span>01</span> Главная</a>
-<a href="index.html#news" ><span>02</span> Новости</a>
-<a href="games.html" ><span>03</span> Мини-игры</a>
-<a href="packs.html" ><span>04</span> Ресурс-паки</a>
-<a href="index.html#launcher" ><span>05</span> Лаунчер</a>
-<a href="https://t.me/mafryata" ><span>06</span> Telegram ↗</a>
-<a href="https://discord.gg/WU2s5YCsh7" ><span>07</span> Discord ↗</a>
+<nav id="menu"><a href="index.html" aria-current="page">Главная</a>
+<a href="index.html#news" >Новости</a>
+<a href="games.html" >Мини-игры</a>
+<a href="packs.html" >Ресурс-паки</a>
+<a href="index.html#launcher" >Лаунчер</a>
+<a href="https://t.me/mafryata" >Telegram ↗</a>
+<a href="https://discord.gg/WU2s5YCsh7" >Discord ↗</a>
 </nav></div></header>
 <div class="tools wrap"><span>❄　Зимний сезон</span><button id="note" aria-label="Музыка" aria-expanded="false" aria-controls="music">♫</button><button id="join">Регистрация</button></div>
 <main><div class="wrap"><section id="launcher">
-<div class="intro"><b>✦　ИГРОВОЕ СООБЩЕСТВО</b><h1>MAFRYATA</h1>
+<div class="intro"><b>✦　ИГРОВОЕ СООБЩЕСТВО</b><h1 class="winter-title"><img src="title.svg" alt="MAFRYATA"></h1>
 <p>Играем вместе в Minecraft, GTA V и CS2.<br>Заходи в Discord и собирай команду.</p>
 <div class="links"><a class="btn" href="https://github.com/Mafrenok/MAFRYATA-Launcher/releases/download/v0.3.1/Mafryata-Setup-0.3.1.exe">↓　Скачать лаунчер</a><a href="https://discord.gg/WU2s5YCsh7">Discord ↗</a></div>
 <small>Windows x64　·　Mafryata Launcher 0.3.1</small></div></section>
 <div class="shortcuts"><a href="games.html">✦　Мини-игры <span>→</span></a><a href="packs.html">◇　Ресурс-паки <span>→</span></a></div>
 <section id="news"><div class="section-heading"><h2>Новости сообщества</h2><a href="https://t.me/mafryata">Все в Telegram ↗</a></div>
-<a class="post" href="https://github.com/Mafrenok/MAFRYATA-Launcher/releases/tag/v0.3.1"><div class="stamp"><img src="mark.svg" alt=""></div><div><b>РЕЛИЗ　/　0.3.1</b><h3>Вышел Mafryata Launcher</h3>Создавай сборки Minecraft, подбирай моды и смотри скриншоты в одном окне.</div><span>↗</span></a>
-<a class="post" href="games.html"><div class="stamp">?</div><div><b>МИНИ-ИГРЫ</b><h3>Насколько ты знаешь игры?</h3>По 10 вопросов про GTA V, Minecraft и CS2. Сможешь пройти без ошибок?</div><span>→</span></a>
-<a class="post" href="https://discord.gg/WU2s5YCsh7"><div class="stamp">#</div><div><b>DISCORD</b><h3>Встречаемся в Discord</h3>Заходи в голосовые комнаты. Скоро на сервере появятся турниры и новые роли.</div><span>↗</span></a>
-</section></div></main>
+<div class="grid">
+<a class="card post launcher-post" href="https://github.com/Mafrenok/MAFRYATA-Launcher/releases/tag/v0.3.1"><div class="cover feature"><img src="mark.svg" class="feature-logo" alt=""><div class="launch-mark"><img src="title.svg" alt="MAFRYATA"><strong>LAUNCHER</strong></div></div><div class="text"><b>Релиз · 0.3.1</b><h3>Вышел Mafryata Launcher<span class="post-arrow" aria-hidden="true">↗</span></h3><p>Создавай сборки Minecraft, подбирай моды и смотри скриншоты в одном окне.</p></div></a>
+<a class="card post games-post" href="games.html"><div class="cover feature"><img src="gaming-desk.webp" alt="" loading="lazy"></div><div class="text"><b>Мини-игры</b><h3>Насколько ты знаешь игры?<span class="post-arrow" aria-hidden="true">→</span></h3><p>По 10 вопросов про GTA V, Minecraft и CS2. Сможешь пройти без ошибок?</p></div></a>
+<a class="card post discord-post" href="https://discord.gg/WU2s5YCsh7"><div class="cover feature"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M5 4L9 3L10 5H14L15 3L19 4Q23 9 23 18L17 21L15.5 19L18 17.5Q12 20 6 17.5L8.5 19L7 21L1 18Q1 9 5 4M6 12.5a2 2.4 0 1 0 4 0a2 2.4 0 1 0-4 0M14 12.5a2 2.4 0 1 0 4 0a2 2.4 0 1 0-4 0"/></svg></div><div class="text"><b>Discord</b><h3>Встречаемся в Discord<span class="post-arrow" aria-hidden="true">↗</span></h3><p>Заходи в голосовые комнаты. Скоро на сервере появятся турниры и новые роли.</p></div></a>
+</div></section></div></main>
 <footer class="wrap">© 2026 MAFRYATA <a href="#">Наверх ↑</a></footer>
 </body></html>
 

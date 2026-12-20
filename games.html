@@ -7,21 +7,21 @@
 <meta name="description" content="Игровое сообщество Mafryata. Ресурс-паки для Minecraft 1.8.9, мини-игры и новости сообщества.">
 <link rel="icon" href="mark.svg">
 <link rel="stylesheet" href="style.css?v=3">
-<link rel="stylesheet" href="polar.css?v=alpine2">
+<link rel="stylesheet" href="polar.css?v=winter2026-3">
 <script defer src="script.js?v=3"></script>
 <script defer src="portal.js"></script>
 </head>
 <body class="games">
 <header><div class="bar">
-<a class="brand" href="index.html"><img src="mark.svg" alt="">MAFRYATA</a>
+<a class="brand" href="index.html"><img src="mark.svg" alt=""><img class="brand-title" src="title.svg" alt="MAFRYATA"></a>
 <button id="toggle" aria-controls="menu" aria-label="Меню" aria-expanded="false">☰</button>
-<nav id="menu"><a href="index.html" ><span>01</span> Главная</a>
-<a href="index.html#news" ><span>02</span> Новости</a>
-<a href="games.html" aria-current="page"><span>03</span> Мини-игры</a>
-<a href="packs.html" ><span>04</span> Ресурс-паки</a>
-<a href="index.html#launcher" ><span>05</span> Лаунчер</a>
-<a href="https://t.me/mafryata" ><span>06</span> Telegram ↗</a>
-<a href="https://discord.gg/WU2s5YCsh7" ><span>07</span> Discord ↗</a>
+<nav id="menu"><a href="index.html" >Главная</a>
+<a href="index.html#news" >Новости</a>
+<a href="games.html" aria-current="page">Мини-игры</a>
+<a href="packs.html" >Ресурс-паки</a>
+<a href="index.html#launcher" >Лаунчер</a>
+<a href="https://t.me/mafryata" >Telegram ↗</a>
+<a href="https://discord.gg/WU2s5YCsh7" >Discord ↗</a>
 </nav></div></header>
 <div class="tools wrap"><span>❄　Зимний сезон</span><button id="note" aria-label="Музыка" aria-expanded="false" aria-controls="music">♫</button><button id="join">Регистрация</button></div>
 <main>
@@ -32,15 +32,15 @@
 <p>Выбери игру. В каждой викторине 10 вопросов и 3 варианта ответа.</p>
 <div class="grid">
 <button class="card" onclick="openQuiz('gta')">
-<div class="cover" aria-hidden="true">01</div>
+<div class="cover quiz-gta"><img src="los-angeles.webp" alt="" loading="lazy"></div>
 <div class="text"><b>Играть · 10 вопросов</b>
 <h3>GTA V <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill-rule="evenodd" d="M5 19 19 5M6 5h13v13"/></svg></h3></div></button>
 <button class="card" onclick="openQuiz('minecraft')">
-<div class="cover" aria-hidden="true">02</div>
+<div class="cover quiz-mc"><div class="trio"><img src="textures/Purple-diamond.png" alt=""><img src="textures/Purple-diamond_chestplate.png" alt=""><img src="textures/Purple-diamond_pickaxe.png" alt=""></div></div>
 <div class="text"><b>Играть · 10 вопросов</b>
 <h3>Minecraft <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill-rule="evenodd" d="M5 19 19 5M6 5h13v13"/></svg></h3></div></button>
 <button class="card" onclick="openQuiz('cs2')">
-<div class="cover" aria-hidden="true">03</div>
+<div class="cover quiz-cs"><img src="gaming-desk.webp" alt="" loading="lazy"></div>
 <div class="text"><b>Играть · 10 вопросов</b>
 <h3>Counter-Strike 2 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill-rule="evenodd" d="M5 19 19 5M6 5h13v13"/></svg></h3></div></button></div></section>
 <section id="round" hidden>
