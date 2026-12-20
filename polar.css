@@ -106,3 +106,8 @@ header .bar{height:66px}.tools{height:66px;gap:8px;font-size:13px}.tools button{
 .pop{right:3vw;top:76px;max-height:calc(100dvh - 88px)}.inner{padding-top:30px}
 }
 @media(max-width:380px){.tools span{font-size:0}.tools span:before{content:'❄';font-size:18px}.intro small{font-size:10px}.shortcuts a{font-size:13px}.links a,.links .btn{padding-inline:10px}}
+
+/* So the photograph continues naturally behind the news and shortcuts. */
+#launcher::before{mask-image:linear-gradient(#000 0%,#000 54%,transparent 100%)}
+.pop input[type=checkbox]{width:auto;padding:0;margin:0;accent-color:#ba8afc}
+.pop label{display:flex;align-items:center;gap:9px;margin-top:12px}
