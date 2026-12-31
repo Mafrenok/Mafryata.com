@@ -73,7 +73,7 @@
 <div class="actions">
 <a class="btn" href="packs.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill-rule="evenodd" d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Ресурс-паки</a>
 <a class="btn secondary" href="games.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 6h10q4 0 5 11q0 5-6-1H8q-6 6-6 1Q3 6 7 6ZM6 11h4M8 9v4m7-1h.2M18 10h.2"/></svg>Мини-игры</a>
-<a id="launcher" class="btn launcher" href="https://github.com/Mafrenok/MAFRYATA-Launcher/releases/download/v0.3.1/Mafryata-Setup-0.3.1.exe" download="Mafryata-Setup-0.3.1.exe" title="Windows · Mafryata Launcher 0.3.1"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Скачать Mafryata Launcher</a>
+<a id="launcher" class="btn launcher" href="https://github.com/Mafrenok/MAFRYATA-Launcher/releases/latest" title="Windows · Последняя версия Mafryata Launcher"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Скачать Mafryata Launcher</a>
 </div></div></section>
 <section class="wrap news" id="news">
 <div class="section-heading">
@@ -95,4 +95,45 @@
 <h3>Встречаемся в Discord <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill-rule="evenodd" d="M5 19 19 5M6 5h13v13"/></svg></h3>Заходи в голосовые комнаты. Скоро на сервере появятся турниры и новые роли.</div></a>
 </div></section></main>
 <footer class="wrap">© 2026 MAFRYATA <a href="#">Наверх ↑</a></footer>
+<script>
+(() => {
+  const link = document.getElementById('launcher');
+  const fallback = link.href;
+  const repo = 'Mafrenok/MAFRYATA-Launcher';
+  let busy = false;
+  link.addEventListener('click', async event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (busy) return;
+    busy = true;
+    const label = link.lastChild;
+    const original = label.textContent;
+    label.textContent = 'Проверяем версию…';
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 6000);
+    let destination = fallback;
+    try {
+      const response = await fetch('https://api.github.com/repos/' + repo + '/releases/latest',
+        {cache:'no-store', signal:controller.signal});
+      if (!response.ok) throw Error();
+      const release = await response.json();
+      if (release.draft || release.prerelease) throw Error();
+      const version = release.tag_name.replace(/^v/, '');
+      const installer = release.assets.find(asset =>
+        asset.state === 'uploaded' && asset.size > 0 &&
+        asset.name === 'Mafryata-Setup-' + version + '.exe' &&
+        asset.browser_download_url === 'https://github.com/' + repo + '/releases/download/' +
+          encodeURIComponent(release.tag_name) + '/' + encodeURIComponent(asset.name));
+      if (installer) destination = installer.browser_download_url;
+    } catch {
+      // GitHub's latest release page also works when the API is rate limited.
+    } finally {
+      clearTimeout(timer);
+      label.textContent = original;
+      busy = false;
+    }
+    window.location.assign(destination);
+  });
+})();
+</script>
 </body></html>
