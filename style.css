@@ -155,3 +155,14 @@ progress{width:100%;height:7px;margin:16px 0;accent-color:#b182ff}
  .btn svg{width:17px}
  #finish .btn{flex:1 0 100%}
 }
+
+/* Holiday lights along the underside of the navigation bar */
+header::after {
+  content: "";
+  position: absolute;
+  inset: 100% 0 auto;
+  height: 22px;
+  pointer-events: none;
+  z-index: -1;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='576' height='22'%3E%3Cdefs%3E%3Cg id='lamp'%3E%3Ccircle cy='3' r='9' opacity='.06'/%3E%3Ccircle cy='3' r='6' opacity='.14'/%3E%3Ccircle cy='3' r='4.5' opacity='.18'/%3E%3Crect x='-2' y='-1' width='4' height='3' rx='1' fill='%23615971'/%3E%3Cellipse cy='3' rx='3.1' ry='3.8'/%3E%3Ccircle cx='-1' cy='2' r='1' fill='white' opacity='.52'/%3E%3C/g%3E%3C/defs%3E%3Cpath fill='none' stroke='%23948ba6' stroke-opacity='.68' stroke-width='.9' d='M0 1 q72 9 144 0 q72 9 144 0 q72 9 144 0 q72 9 144 0'/%3E%3Cg transform='translate(28.8 3.9) rotate(15)' fill='%23298fff'%3E%3Cuse xlink:href='%23lamp'/%3E%3C/g%3E%3Cg transform='translate(86.4 5.3) rotate(-16)' fill='%23f086ff'%3E%3Cuse xlink:href='%23lamp'/%3E%3C/g%3E%3Cg transform='translate(144.0 1.0) rotate(9)' fill='%230ad795'%3E%3Cuse xlink:href='%23lamp'/%3E%3C/g%3E%3Cg transform='translate(201.6 5.3) rotate(-21)' fill='%23ffdf39'%3E%3Cuse xlink:href='%23lamp'/%3E%3C/g%3E%3Cg transform='translate(259.2 3.9) rotate(18)' fill='%23b958f5'%3E%3Cuse xlink:href='%23lamp'/%3E%3C/g%3E%3Cg transform='translate(316.8 3.9) rotate(-11)' fill='%23298fff'%3E%3Cuse xlink:href='%23lamp'/%3E%3C/g%3E%3Cg transform='translate(374.4 5.3) rotate(14)' fill='%23f086ff'%3E%3Cuse xlink:href='%23lamp'/%3E%3C/g%3E%3Cg transform='translate(432.0 1.0) rotate(-13)' fill='%230ad795'%3E%3Cuse xlink:href='%23lamp'/%3E%3C/g%3E%3Cg transform='translate(489.6 5.3) rotate(18)' fill='%23ffdf39'%3E%3Cuse xlink:href='%23lamp'/%3E%3C/g%3E%3Cg transform='translate(547.2 3.9) rotate(-9)' fill='%23b958f5'%3E%3Cuse xlink:href='%23lamp'/%3E%3C/g%3E%3C/svg%3E") repeat-x center top;
+}
